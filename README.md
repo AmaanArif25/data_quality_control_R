@@ -12,10 +12,7 @@ Many statistical models and machine learning algorithms fail or produce skewed r
 
 ## Repository Structure
 ```text
-├── data/
-│   └── DATA_SET_REFERENCE_2.csv    # Raw input dataset (1,260 rows x 9 columns)
-├── scripts/
-│   └── data_quality_control.R      # Main QC and unit-testing pipeline
+├──  data_quality_control.R         # Main QC and unit-testing pipeline
 └── README.md                       # Project documentation
 ```
 
